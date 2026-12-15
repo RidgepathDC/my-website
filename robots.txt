@@ -21,9 +21,5 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-# Optional: Block pure AI model-training scrapers while keeping live search agents open
-# User-agent: GPTBot
-# Disallow: /
-
-# Point agents and crawlers to your sitemap
-Sitemap: https://yourdomain.com/sitemap.xml
+# Sitemap Location
+Sitemap: https://ridgepathconsulting.com/sitemap.xml
