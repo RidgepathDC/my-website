@@ -1,0 +1,29 @@
+# Standard Search Engines
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /login/
+Disallow: /api/
+
+# AI Search & Answer Agents (ChatGPT, Perplexity, Claude, Google AI)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Optional: Block pure AI model-training scrapers while keeping live search agents open
+# User-agent: GPTBot
+# Disallow: /
+
+# Point agents and crawlers to your sitemap
+Sitemap: https://yourdomain.com/sitemap.xml
