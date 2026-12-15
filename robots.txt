@@ -1,9 +1,10 @@
-# Standard Search Engines
+# Standard Search Engines & Content Signals
 User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /login/
 Disallow: /api/
+Content-Signal: ai-train=no, search=yes, ai-input=yes
 
 # AI Search & Answer Agents (ChatGPT, Perplexity, Claude, Google AI)
 User-agent: OAI-SearchBot
